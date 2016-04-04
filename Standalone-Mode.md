@@ -89,3 +89,32 @@ docker-machine-driver-sakuracloud info [parameter name]
 
 項目名は`list`コマンドにて確認してください。
 
+## bash-completion
+
+スタンドアロンモードではbash-completionを有効にすることで、
+  - コマンドの補完
+  - set/clear/infoコマンド時の項目名の補完
+  - setコマンド時の設定値の補完
+が可能です。
+
+## bash-completionの有効化
+
+Linuxの場合はMinimal installでなければ有効になっているはずです。
+Macの場合は以下コマンドでインストールしておきます。
+
+```
+brew install bash-completion
+```
+
+次にcompletionスクリプトを配置します。
+bash-completionスクリプトは`/etc/bash_completion.d/`などにあるはずです。
+
+(Macの場合は`/usr/local/etc/bash_completion.d/`など)
+
+`etc/bash_completion.d/`にcompletionスクリプトを配置するには以下のようにします。
+
+```
+curl -L https://raw.githubusercontent.com/yamamoto-febc/docker-machine-sakuracloud/master/contrib/completion/bash/docker-machine-driver-sakuracloud.bash > /etc/bash_completion.d/docker-machine-driver-sakuracloud
+```
+
+次回ログインからdocker-machine-driver-sakuracloudコマンドに対してbash-completionが有効になります。
