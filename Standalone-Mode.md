@@ -18,7 +18,7 @@
 
 ## 各コマンドの詳細
 
-### `list`
+### `list`コマンド
 
 #### 動作
 
@@ -38,3 +38,54 @@ docker-machine-driver-sakuracloud list
     - `Environment` : 環境変数にて設定されている項目
     - `File` : スタンドアロンモードで設定されている項目 
   - `CURRENT SETTING` : 現在の設定値
+
+### `set`コマンド
+
+#### 動作
+
+指定の項目に値を設定します。
+
+#### コマンド書式
+
+```bash
+docker-machine-driver-sakuracloud set [parameter name] [value]
+```
+
+[parameter name] : 設定したい項目名
+[value]          : 設定値
+
+項目名は`list`コマンドにて確認してください。
+
+
+### `clear`コマンド
+
+#### 動作
+
+指定の項目の設定値をクリアします。
+
+#### コマンド書式
+
+```bash
+docker-machine-driver-sakuracloud clear [parameter name]
+```
+
+[parameter name] : 設定したい項目名
+
+項目名は`list`コマンドにて確認してください。
+
+### `info`コマンド
+
+#### 動作
+
+指定の項目の現在の設定値、詳細な説明を表示します。
+
+#### コマンド書式
+
+```bash
+docker-machine-driver-sakuracloud info [parameter name]
+```
+
+[parameter name] : 設定したい項目名
+
+項目名は`list`コマンドにて確認してください。
+
