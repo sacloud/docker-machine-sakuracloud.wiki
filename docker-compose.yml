@@ -1,0 +1,9 @@
+version: '2'
+services:
+  gollum:
+    build: .
+    ports:
+      - "80:80"
+    volumes:
+      - /home/ubuntu/wiki:/wiki
+    command: ["gollum", "--port", "80" , "--config" , "auth.rb" , "--allow-uploads" ]
